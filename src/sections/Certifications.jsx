@@ -10,16 +10,40 @@ import {
 
 const certifications = [
   {
-    src: "/projects/certification/php programming course.jpg",
+    src: "/projects/certification/php-programming-course.webp",
     caption: "PHP Programming Course",
   },
   {
-    src: "/projects/certification/intensive bootcamp with react js.png",
+    src: "/projects/certification/intensive-bootcamp-with-react-js.webp",
     caption: "Intensive Bootcamp React JS",
   },
   {
-    src: "/projects/certification/seminar how to build a rest api with laravel.jpg",
+    src: "/projects/certification/seminar-how-to-build-a-rest-api-with-laravel.webp",
     caption: "Seminar REST API dengan Laravel",
+  },
+  {
+    src: "/projects/certification/bwa-blade-templating-laravel.webp",
+    caption: "BWA Blade Templating Laravel",
+  },
+  {
+    src: "/projects/certification/bwa-eloquent-laravel.webp",
+    caption: "BWA Eloquent Laravel",
+  },
+  {
+    src: "/projects/certification/sertifikat-decision-support-system.webp",
+    caption: "Sertifikat Decision Support System",
+  },
+  {
+    src: "/projects/certification/sertifikat-oracle-academy.webp",
+    caption: "Sertifikat Oracle Academy",
+  },
+  {
+    src: "/projects/certification/skillvull-css-dasar.webp",
+    caption: "Skillvull CSS Dasar",
+  },
+  {
+    src: "/projects/certification/web-and-mobile-testing-qa-tester.webp",
+    caption: "Web and Mobile Testing QA Tester",
   },
 ];
 
@@ -81,7 +105,7 @@ export const Certifications = () => {
         <motion.div
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.3, margin: "0px 0px -80px 0px" }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         >
           <div className="relative overflow-hidden">
@@ -96,7 +120,7 @@ export const Certifications = () => {
             <motion.div style={{ x: marqueeShift }}>
               <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
                 {[...certifications, ...certifications].map((cert, idx) => (
-                  <div key={idx} className="flex-shrink-0 px-3">
+                  <div key={`${cert.caption}-${idx}`} className="flex-shrink-0 px-3">
                     <button
                       onClick={() => setActiveCert(idx % certifications.length)}
                       className="group block w-[260px] sm:w-[320px] text-left"

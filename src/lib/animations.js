@@ -28,9 +28,17 @@ export const staggerItem = {
   },
 };
 
-export const viewportOnce = { once: true, amount: 0.2 };
-export const gridViewportOnce = { once: true, amount: 0.15 };
-export const galleryViewportOnce = { once: true, amount: 0.1 };
+export const viewportOnce = { once: true, amount: 0.3 };
+export const gridViewportOnce = {
+  once: true,
+  amount: 0.3,
+  margin: "0px 0px -100px 0px",
+};
+export const galleryViewportOnce = {
+  once: true,
+  amount: 0.2,
+  margin: "0px 0px -100px 0px",
+};
 
 const EASE = [0.16, 1, 0.3, 1];
 

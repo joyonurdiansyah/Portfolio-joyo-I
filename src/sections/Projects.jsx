@@ -18,106 +18,106 @@ const projectTabs = [
       "Momen nyata dari lapangan — remote support, konfigurasi jaringan, hingga serah terima ke user.",
     photos: [
       {
-        src: "/projects/support/01-remote/remote-monitoring-cctv.jpeg",
+        src: "/projects/support/01-remote/remote-monitoring-cctv.webp",
         caption: "Remote Monitoring CCTV",
         
       },
       {
-        src: "/projects/support/01-remote/remote-session-laptop.jpeg",
+        src: "/projects/support/01-remote/remote-session-laptop.webp",
         caption: "Remote Session Laptop",
       },
       {
-        src: "/projects/support/02-setup-outlook/outlook-account-added.jpeg",
+        src: "/projects/support/02-setup-outlook/outlook-account-added.webp",
         caption: "Akun Outlook Ditambahkan",
         
       },
       {
-        src: "/projects/support/02-setup-outlook/outlook-setup-screen.jpeg",
+        src: "/projects/support/02-setup-outlook/outlook-setup-screen.webp",
         caption: "Setup Outlook",
       },
       {
-        src: "/projects/support/03-jaringan-ap-printer/pasang-access-point.jpeg",
+        src: "/projects/support/03-jaringan-ap-printer/pasang-access-point.webp",
         caption: "Pasang Access Point",
         
       },
       {
-        src: "/projects/support/03-jaringan-ap-printer/setup-printer.jpeg",
+        src: "/projects/support/03-jaringan-ap-printer/setup-printer.webp",
         caption: "Setup Printer",
       },
       {
-        src: "/projects/support/03-jaringan-ap-printer/konfigurasi-cctv-nvr.jpeg",
+        src: "/projects/support/03-jaringan-ap-printer/konfigurasi-cctv-nvr.webp",
         caption: "Konfigurasi CCTV & NVR",
         
       },
       {
-        src: "/projects/support/03-jaringan-ap-printer/instalasi-display-wall.jpeg",
+        src: "/projects/support/03-jaringan-ap-printer/instalasi-display-wall.webp",
         caption: "Setup Proyektor untuk Meeting",
       },
       {
-        src: "/projects/support/04-serah-terima-user/serah-terima-device-user.jpeg",
+        src: "/projects/support/04-serah-terima-user/serah-terima-device-user.webp",
         caption: "Serah Terima Device",
         
       },
       {
-        src: "/projects/support/04-serah-terima-user/serah-terima-scanner.jpeg",
+        src: "/projects/support/04-serah-terima-user/serah-terima-scanner.webp",
         caption: "Perbaiki Scanner Android Honeywell Tidak Bisa Scan",
       },
       {
-        src: "/projects/support/04-serah-terima-user/handover-laptop-user.jpeg",
+        src: "/projects/support/04-serah-terima-user/handover-laptop-user.webp",
         caption: "Handover Laptop",
         
       },
       {
-        src: "/projects/support/05-bongkar-pasang-switch/bongkar-unit-pc.jpeg",
+        src: "/projects/support/05-bongkar-pasang-switch/bongkar-unit-pc.webp",
         caption: "Bongkar Unit PC",
         
       },
       {
-        src: "/projects/support/05-bongkar-pasang-switch/pasang-switch-kabel.jpeg",
+        src: "/projects/support/05-bongkar-pasang-switch/pasang-switch-kabel.webp",
         caption: "Setting NVR Hikvision & Setup HDD",
       },
       {
-        src: "/projects/support/05-bongkar-pasang-switch/konfigurasi-switch-manual.jpeg",
+        src: "/projects/support/05-bongkar-pasang-switch/konfigurasi-switch-manual.webp",
         caption: "Konfigurasi Switch",
         
       },
       {
-        src: "/projects/support/06-test-ap-lan-switch/test-koneksi-cmd.jpeg",
+        src: "/projects/support/06-test-ap-lan-switch/test-koneksi-cmd.webp",
         caption: "Test Koneksi CMD",
       },
       {
-        src: "/projects/support/06-test-ap-lan-switch/test-update-laptop.jpeg",
+        src: "/projects/support/06-test-ap-lan-switch/test-update-laptop.webp",
         caption: "Test Update Laptop",
         
       },
       {
-        src: "/projects/support/06-test-ap-lan-switch/unboxing-device-baru.jpeg",
+        src: "/projects/support/06-test-ap-lan-switch/unboxing-device-baru.webp",
         caption: "Unboxing Device Baru",
       },
       {
-        src: "/projects/support/06-test-ap-lan-switch/maintenance-rack-server.jpeg",
+        src: "/projects/support/06-test-ap-lan-switch/maintenance-rack-server.webp",
         caption: "Maintenance Rack Server",
         
       },
       {
-        src: "/projects/support/06-test-ap-lan-switch/pengecekan-jaringan-desk.jpeg",
+        src: "/projects/support/06-test-ap-lan-switch/pengecekan-jaringan-desk.webp",
         caption: "Pengecekan Jaringan",
       },
       {
-        src: "/projects/support/06-test-ap-lan-switch/setup-laptop-baru.jpeg",
+        src: "/projects/support/06-test-ap-lan-switch/setup-laptop-baru.webp",
         caption: "Setup Laptop Baru",
         
       },
       {
-        src: "/projects/support/07-teamwork/cek-jalur-cctv-bermasalah.jpeg",
+        src: "/projects/support/07-teamwork/cek-jalur-cctv-bermasalah.webp",
         caption: "Cek Jalur CCTV Bermasalah - Site Pangkalan 6",
       },
       {
-        src: "/projects/support/07-teamwork/cleaning-preventive-maintenance-cpu.jpeg",
+        src: "/projects/support/07-teamwork/cleaning-preventive-maintenance-cpu.webp",
         caption: "Preventive Maintenance & Cleaning CPU",
       },
       {
-        src: "/projects/support/07-teamwork/pendataan-adopt-unifi.jpeg",
+        src: "/projects/support/07-teamwork/pendataan-adopt-unifi.webp",
         caption: "Pendataan & Adopt Unifi",
       },
     ],
@@ -132,7 +132,7 @@ const projectTabs = [
         title: "E-Klinik BAS",
         description:
           "Aplikasi internal untuk mengelola data dokter, pasien, dan jadwal pemeriksaan karyawan di lingkungan perusahaan.",
-        image: "/projects/web/project-eklinik.png",
+        image: "/projects/web/project-eklinik.webp",
         tags: ["Laravel 7", "MySQL"],
         stat: { value: "60%", label: "Waktu Proses ↓" },
         link: "#",
@@ -142,7 +142,7 @@ const projectTabs = [
         title: "Form Tamu",
         description:
           "Sistem pendaftaran tamu perusahaan berbasis web, memungkinkan user mengisi form kunjungan secara online tanpa proses manual.",
-        image: "/projects/web/project-form-tamu.png",
+        image: "/projects/web/project-form-tamu.webp",
         tags: ["Laravel", "Online Form"],
         stat: { value: "Online", label: "Pendaftaran Tamu" },
         link: "#",
@@ -152,7 +152,7 @@ const projectTabs = [
         title: "5R System",
         description:
           "Sistem penilaian dan monitoring program 5R (Ringkas, Rapi, Resik, Rawat, Rajin), memudahkan proses penjurian dan laporan hasil evaluasi.",
-        image: "/projects/web/project-5r-system.png",
+        image: "/projects/web/project-5r-system.webp",
         tags: ["Laravel", "Monitoring"],
         stat: { value: "5R", label: "Program Evaluasi" },
         link: "#",
@@ -162,7 +162,7 @@ const projectTabs = [
         title: "Sistem Suhu Boiler",
         description:
           "Monitoring suhu PLC Boiler secara real-time menggunakan integrasi Node-RED dan Laravel, dengan grafik tren suhu dan alert otomatis saat melewati batas aman.",
-        image: "/projects/web/project-sistem-boiler.png",
+        image: "/projects/web/project-sistem-boiler.webp",
         tags: ["Node-RED", "Laravel"],
         stat: { value: "Real-time", label: "Monitoring Suhu" },
         link: "#",
@@ -172,7 +172,7 @@ const projectTabs = [
         title: "InfraHD Helpdesk",
         description:
           "Sistem pengelolaan tiket permintaan dan gangguan infrastruktur IT di seluruh site perusahaan, mempercepat penanganan laporan dari user.",
-        image: "/projects/web/project-infra-ticketing-helpdesk.jpg",
+        image: "/projects/web/project-infra-ticketing-helpdesk.webp",
         tags: ["Laravel", "Ticketing"],
         stat: { value: "Multi-site", label: "Coverage" },
         link: "#",
@@ -182,7 +182,7 @@ const projectTabs = [
         title: "NetGuard",
         description:
           "Dashboard monitoring uptime router, ping response, dan bandwidth usage secara real-time, dengan notifikasi otomatis saat koneksi terputus.",
-        image: "/projects/web/monitoring-ping-tool-laravel.jpg",
+        image: "/projects/web/monitoring-ping-tool-laravel.webp",
         tags: ["Laravel", "API Monitoring"],
         stat: { value: "99.5%", label: "Network Uptime" },
         link: "#",
@@ -192,7 +192,7 @@ const projectTabs = [
         title: "Serah Terima Aset (STA)",
         description:
           "Sistem serah terima aset digital dengan REST API Laravel dan SPA React — dilengkapi tanda tangan digital, export PDF/Excel, dan generate barcode otomatis untuk lembar STA.",
-        image: "/projects/web/kiat serah terima asset .png",
+        image: "/projects/web/kiat-serah-terima-asset.webp",
         tags: ["Laravel 11", "React 19"],
         stat: { value: "100%", label: "Proses Digital" },
         link: "#",
@@ -202,7 +202,7 @@ const projectTabs = [
         title: "Kiat Tracker Android",
         description:
           "Sistem tracking device Android real-time — aplikasi mobile dibangun dengan Flutter, web dashboard dengan React + Supabase, mencakup background GPS tracking, geofence otomatis, live map monitoring, dan dokumentasi API otomatis (Swagger).",
-        image: "/projects/web/kiat tracker android.png",
+        image: "/projects/web/kiat-tracker-android.webp",
         tags: ["Flutter", "React", "Supabase"],
         stat: { value: "Real-time", label: "GPS Tracking" },
         link: "#",
@@ -220,7 +220,7 @@ const projectTabs = [
         title: "Yeekhan Original Indonesia",
         description:
           "Desain UI/UX untuk platform e-commerce UMKM lokal yang berfokus pada produk fashion dan aksesoris.",
-        image: "/projects/UI-design/ui/ux yeekhan original indonesia.png",
+        image: "/projects/UI-design/ui/ux-yeekhan-original-indonesia.webp",
         tags: ["Figma", "E-commerce"],
         stat: { value: "B2B", label: "Platform" },
         link: "#",
@@ -230,7 +230,7 @@ const projectTabs = [
         title: "Design System & Style Guide",
         description:
           "Mencakup warna, tipografi, ikon, dan komponen UI (tombol, form, navigasi) agar tampilan aplikasi tetap seragam.",
-        image: "/projects/UI-design/ui/style guide.png",
+        image: "/projects/UI-design/ui/style-guide.webp",
         tags: ["Figma", "Components"],
         stat: { value: "100%", label: "Konsistensi UI" },
         link: "#",
@@ -240,7 +240,7 @@ const projectTabs = [
         title: "Aplikasi Kendaraan Dinas (PUSINFOLAHTA TNI)",
         description:
           "Wireframe, visual design, dan prototype UI aplikasi kendaraan dinas berbasis Android, dilengkapi dokumentasi UML dan usability testing.",
-        image: "/projects/UI-design/ui/ui randis kendaraan dinas.png",
+        image: "/projects/UI-design/ui/ui-randis-kendaraan-dinas.webp",
         tags: ["Adobe XD", "UML"],
         stat: { value: "TNI", label: "Client" },
         link: "#",
@@ -315,7 +315,7 @@ export const Projects = () => {
         <motion.div
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.4 }}
+          viewport={{ once: true, amount: 0.4, margin: "0px 0px -80px 0px" }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="flex justify-center mb-8"
         >

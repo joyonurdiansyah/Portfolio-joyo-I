@@ -4,7 +4,6 @@ import {
   ChevronDown,
   Github,
   Linkedin,
-  Twitter,
   Download,
 } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
@@ -46,7 +45,7 @@ export const Hero = () => {
       {/* Bg */}
       <div className="absolute inset-0">
         <img
-          src="/hero-bg.jpg"
+          src="/hero-bg.webp"
           alt="Hero image"
           className="w-full h-full object-cover opacity-40"
         />
@@ -57,6 +56,7 @@ export const Hero = () => {
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {[...Array(30)].map((_, i) => (
           <div
+            key={i}
             className="absolute w-1.5 h-1.5 rounded-full opacity-60"
             style={{
               backgroundColor: "#2F6FED",
@@ -93,7 +93,7 @@ export const Hero = () => {
               <motion.h1
                 variants={staggerItem}
                 style={{ skewY: skew }}
-                className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight"
+                className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight"
               >
                 Membangun <span className="text-primary glow-text">solusi</span>
                 <br />
@@ -105,7 +105,7 @@ export const Hero = () => {
               </motion.h1>
               <motion.p
                 variants={staggerItem}
-                className="text-base md:text-lg text-muted-foreground max-w-lg"
+                className="text-sm md:text-base text-muted-foreground max-w-lg"
               >
                 Halo, saya Joyo Nurdiansyah — lulusan Sistem Informasi dengan
                 pengalaman dalam pengembangan aplikasi internal, IT Support, dan
@@ -136,9 +136,8 @@ export const Hero = () => {
             >
               <span className="text-sm text-muted-foreground">Ikuti saya: </span>
               {[
-                { icon: Github, href: "#" },
+                { icon: Github, href: "https://github.com/joyonurdiansyah" },
                 { icon: Linkedin, href: "https://linkedin.com/in/joyo-nurdiansyah" },
-                { icon: Twitter, href: "#" },
               ].map((social, idx) => (
                 <a
                   key={idx}
@@ -158,7 +157,7 @@ export const Hero = () => {
             className="relative"
           >
             {/* Profile Image */}
-            <div className="relative max-w-md mx-auto">
+            <div className="relative max-w-sm mx-auto">
               <div
                 className="absolute inset-0 
               rounded-3xl bg-gradient-to-br 
@@ -167,7 +166,7 @@ export const Hero = () => {
               />
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
-                  src="/projects/porto/foto-profile-formal.jpg"
+                  src="/projects/porto/foto-profile-formal.webp"
                   alt="Joyo Nurdiansyah"
                   className="w-full aspect-[4/5] object-cover rounded-2xl"
                 />
@@ -197,7 +196,7 @@ export const Hero = () => {
         <motion.div
           initial={{ opacity: 0, y: 32 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.3, margin: "0px 0px -80px 0px" }}
           transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
           className="py-16 md:py-24 lg:py-28"
         >
@@ -216,7 +215,7 @@ export const Hero = () => {
             <motion.div style={{ x: marqueeShift }}>
               <div className="flex animate-marquee">
                 {[...skills, ...skills].map((skill, idx) => (
-                  <div key={idx} className="flex-shrink-0 px-8 py-4">
+                  <div key={`${skill}-${idx}`} className="flex-shrink-0 px-8 py-4">
                     <span className="text-xl font-semibold text-muted-foreground/50 hover:text-muted-foreground transition-colors">
                       {skill}
                     </span>

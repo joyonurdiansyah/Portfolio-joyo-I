@@ -7,6 +7,7 @@ import { Certifications } from "@/sections/Certifications";
 import { Contact } from "@/sections/Contact";
 import { Footer } from "./layout/Footer";
 import SplashCursor from "@/components/SplashCursor";
+import { ScrollToTop } from "@/components/ScrollToTop";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <ScrollToTop />
     </div>
   );
 }

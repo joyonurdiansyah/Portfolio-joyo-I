@@ -26,7 +26,7 @@ export const Button = ({
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className={classes}
+        className={`inline-flex ${classes}`}
         {...props}
       >
         {content}

@@ -82,11 +82,11 @@ export const Contact = () => {
       });
       setFormData({ name: "", email: "", message: "" });
     } catch (err) {
-      console.error("EmailJS error:", error);
+      console.error("EmailJS error:", err);
       setSubmitStatus({
         type: "error",
         message:
-          error.text || "Failed to send message. Please try again later.",
+          err.text || "Failed to send message. Please try again later.",
       });
     } finally {
       setIsLoading(false);
@@ -136,7 +136,7 @@ export const Contact = () => {
           <motion.div
             initial={{ opacity: 0, y: 32 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.3, margin: "0px 0px -80px 0px" }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
             className="glass p-8 rounded-3xl border border-primary/30"
           >
@@ -240,7 +240,7 @@ export const Contact = () => {
             variants={staggerContainer}
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.3, margin: "0px 0px -80px 0px" }}
             className="space-y-6"
           >
             <motion.div variants={staggerItem} className="glass rounded-3xl p-8">

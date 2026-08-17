@@ -44,7 +44,7 @@ export const AnimatedBorderButton = ({ children, href }) => {
         target="_blank"
         rel="noopener noreferrer"
         download
-        className={className}
+        className={`inline-flex ${className}`}
       >
         {content}
       </a>
