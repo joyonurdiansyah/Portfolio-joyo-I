@@ -6,7 +6,6 @@ import {
   staggerContainer,
   staggerItem,
   gridViewportOnce,
-  galleryViewportOnce,
 } from "@/lib/animations";
 
 const projectTabs = [
@@ -365,8 +364,7 @@ export const Projects = () => {
             key={activeTab}
             variants={staggerContainer}
             initial="hidden"
-            whileInView="show"
-            viewport={galleryViewportOnce}
+            animate="show"
             className="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-4"
           >
             {projectTabs[activeTab].photos.map((photo, idx) => (
@@ -394,8 +392,7 @@ export const Projects = () => {
             key={activeTab}
             variants={staggerContainer}
             initial="hidden"
-            whileInView="show"
-            viewport={gridViewportOnce}
+            animate="show"
             className="grid md:grid-cols-2 gap-8"
           >
             {projectTabs[activeTab].projects.map((project) => (
