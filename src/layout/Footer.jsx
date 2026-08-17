@@ -1,8 +1,9 @@
 import { Github, Linkedin, Twitter, Heart } from "lucide-react";
+import { motion } from "framer-motion";
 
 const socialLinks = [
   { icon: Github, href: "#", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
+  { icon: Linkedin, href: "https://linkedin.com/in/joyo-nurdiansyah", label: "LinkedIn" },
   { icon: Twitter, href: "#", label: "Twitter" },
 ];
 
@@ -18,15 +19,21 @@ export const Footer = () => {
 
   return (
     <footer className="py-12 border-t border-border">
-      <div className="container mx-auto px-6">
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.4 }}
+        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+        className="container mx-auto px-6"
+      >
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
             <a href="#" className="text-xl font-bold tracking-tight">
-              PM<span className="text-primary">.</span>
+              JN<span className="text-primary">.</span>
             </a>
             <p className="text-sm text-muted-foreground mt-2">
-              © {currentYear} Pedro Machado. All rights reserved.
+              © {currentYear} Joyo Nurdiansyah. All rights reserved.
             </p>
           </div>
 
@@ -57,7 +64,7 @@ export const Footer = () => {
             ))}
           </div>
         </div>
-      </div>
+      </motion.div>
     </footer>
   );
 };

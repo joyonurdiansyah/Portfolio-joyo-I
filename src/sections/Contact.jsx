@@ -9,24 +9,30 @@ import {
 import { Button } from "@/components/Button";
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
+import { motion } from "framer-motion";
+import {
+  staggerContainer,
+  staggerItem,
+  gridViewportOnce,
+} from "@/lib/animations";
 
 const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "pedro@example.com",
-    href: "mailto:pedro@example.com",
+    value: "joyonurdiansyah7@gmail.com",
+    href: "mailto:joyonurdiansyah7@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+1 (555) 123-4567",
-    href: "tel:+15551234567",
+    value: "081316133984",
+    href: "tel:+6281316133984",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "San Francisco, CA",
+    value: "Kabupaten Bogor, Jawa Barat",
     href: "#",
   },
 ];
@@ -95,24 +101,45 @@ export const Contact = () => {
 
       <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase animate-fade-in">
-            Get In Touch
-          </span>
-          <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
-            Let's build{" "}
+        <motion.div
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="show"
+          viewport={gridViewportOnce}
+          className="text-center max-w-3xl mx-auto mb-16"
+        >
+          <motion.span
+            variants={staggerItem}
+            className="text-secondary-foreground text-sm font-medium tracking-wider uppercase"
+          >
+            Hubungi Saya
+          </motion.span>
+          <motion.h2
+            variants={staggerItem}
+            className="text-4xl md:text-5xl font-bold mt-4 mb-6 text-secondary-foreground"
+          >
+            Mari bangun{" "}
             <span className="font-serif italic font-normal text-white">
-              something great.
+              sesuatu yang hebat.
             </span>
-          </h2>
-          <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            Have a project in mind? I'd love to hear about it. Send me a message
-            and let's discuss how we can work together.
-          </p>
-        </div>
+          </motion.h2>
+          <motion.p
+            variants={staggerItem}
+            className="text-muted-foreground"
+          >
+            Punya proyek atau peluang kerja? Saya siap mendengarkan. Kirim pesan
+            dan mari diskusikan bagaimana kita bisa bekerja sama.
+          </motion.p>
+        </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
-          <div className="glass p-8 rounded-3xl border border-primary/30 animate-fade-in animation-delay-300">
+          <motion.div
+            initial={{ opacity: 0, y: 32 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            className="glass p-8 rounded-3xl border border-primary/30"
+          >
             <form className="space-y-6" onSubmit={handleSubmit}>
               <div>
                 <label
@@ -206,13 +233,19 @@ export const Contact = () => {
                 </div>
               )}
             </form>
-          </div>
+          </motion.div>
 
           {/* Contact Info */}
-          <div className="space-y-6 animate-fade-in animation-delay-400">
-            <div className="glass rounded-3xl p-8">
+          <motion.div
+            variants={staggerContainer}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.2 }}
+            className="space-y-6"
+          >
+            <motion.div variants={staggerItem} className="glass rounded-3xl p-8">
               <h3 className="text-xl font-semibold mb-6">
-                Contact Information
+                Informasi Kontak
               </h3>
               <div className="space-y-4">
                 {contactInfo.map((item, i) => (
@@ -233,21 +266,23 @@ export const Contact = () => {
                   </a>
                 ))}
               </div>
-            </div>
+            </motion.div>
 
             {/* Availability Card */}
-            <div className="glass rounded-3xl p-8 border border-primary/30">
+            <motion.div
+              variants={staggerItem}
+              className="glass rounded-3xl p-8 border border-primary/30"
+            >
               <div className="flex items-center gap-3 mb-4">
                 <span className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
                 <span className="font-medium">Currently Available</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                I'm currently open to new opportunities and exciting projects.
-                Whether you need a full-time engineer or a freelance consultant,
-                let's talk!
+                Saya saat ini terbuka untuk peluang kerja dan proyek baru. Baik
+                untuk posisi full-time maupun freelance, mari berdiskusi!
               </p>
-            </div>
-          </div>
+            </motion.div>
+          </motion.div>
         </div>
       </div>
     </section>

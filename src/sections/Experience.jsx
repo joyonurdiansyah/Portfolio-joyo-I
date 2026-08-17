@@ -1,38 +1,54 @@
+import { motion } from "framer-motion";
+import {
+  staggerContainer,
+  staggerItem,
+  gridViewportOnce,
+} from "@/lib/animations";
+
 const experiences = [
   {
-    period: "2022 — Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
+    period: "Apr 2025 — Sep 2026",
+    role: "Junior Staff IT Support",
+    company: "PT Kiat Ananda Cold Storage, Kabupaten Bogor",
     description:
-      "Leading frontend architecture for a suite of fintech products. Implemented micro-frontend architecture, reduced bundle size by 40%, and mentored a team of 5 developers.",
-    technologies: ["React", "TypeScript", "Next.js", "GraphQL"],
+      "Mengelola inventaris aset IT untuk 50+ perangkat di berbagai lokasi gudang. Mengembangkan web aplikasi manajemen aset berbasis Laravel & PHP sehingga mengurangi waktu pemrosesan hingga 60%. Mengimplementasikan monitoring jaringan real-time (Cacti, PHP Native & SNMP) untuk router Ruijie sehingga meningkatkan uptime hingga 99.5%. Memberikan technical support & troubleshooting hardware/software/jaringan.",
+    technologies: ["Laravel", "PHP", "MySQL", "SNMP", "Cacti"],
     current: true,
   },
   {
-    period: "2020 — 2022",
-    role: "Frontend Engineer",
-    company: "Digital Solutions Co.",
+    period: "Oct 2024 — Mar 2025",
+    role: "QA Manual Tester",
+    company: "PT Infotech Solutions, Rasuna Said Jakarta Selatan",
     description:
-      "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Redux", "Jest", "Cypress"],
+      "Menyusun test case dan UAT (success rate 92%), pengujian API dengan Postman (100% endpoint coverage), serta automation testing dengan Cypress yang mengurangi waktu pengujian manual hingga 40%. Menguji aplikasi Laravel 11 dan menemukan 15+ critical issues sebelum production.",
+    technologies: ["Cypress", "Postman", "Laravel 11", "API Testing"],
     current: false,
   },
   {
-    period: "2019 — 2020",
-    role: "Junior Developer",
-    company: "StartUp Labs",
+    period: "Jun 2023 — Mar 2024",
+    role: "Internship IT Developer",
+    company: "PT Prakarsa Alam Segar, Bekasi",
     description:
-      "Contributed to the development of a SaaS platform from MVP to production. Collaborated with designers to implement pixel-perfect UI components.",
-    technologies: ["React", "Node.js", "MongoDB", "AWS"],
+      "Mengembangkan aplikasi internal PHP & Laravel sehingga meningkatkan produktivitas tim 20%. Membuat aplikasi pengelolaan program 5R dan pengajuan cuti/lembur karyawan.",
+    technologies: ["PHP", "Laravel", "MySQL"],
     current: false,
   },
   {
-    period: "2018 — 2019",
-    role: "Freelance Developer",
-    company: "Self-Employed",
+    period: "Jan 2022 — Jun 2023",
+    role: "Staff IT",
+    company: "PT Global Putra Kreasindo, Kabupaten Bogor",
     description:
-      "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
-    technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
+      "Migrasi 500+ data dari WordPress ke private hosting. Membangun REST API kurir dengan Lumen/Laravel 8, integrasi Payment Gateway Doku, instalasi VM Server Linux/CentOS, serta merancang UI/UX flow Mobile Apps.",
+    technologies: ["Laravel", "Lumen", "Linux", "Doku", "WordPress"],
+    current: false,
+  },
+  {
+    period: "Sep 2021 — Dec 2021",
+    role: "Magang UI Design",
+    company: "PUSINFOLAHTA TNI, Jakarta Timur",
+    description:
+      "Membuat UML (Use Case, Activity, Sequence, Class Diagram), wireframe, dan prototype UI aplikasi kendaraan dinas Android.",
+    technologies: ["UML", "Wireframe", "UI/UX"],
     current: false,
   },
 ];
@@ -47,45 +63,57 @@ export const Experience = () => {
 
       <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16">
-          <span
+        <motion.div
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="show"
+          viewport={gridViewportOnce}
+          className="max-w-3xl mb-16"
+        >
+          <motion.span
+            variants={staggerItem}
             className="text-secondary-foreground text-sm
-           font-medium tracking-wider uppercase animate-fade-in"
+           font-medium tracking-wider uppercase"
           >
-            Career Journey
-          </span>
-          <h2
+            Perjalanan Karier
+          </motion.span>
+          <motion.h2
+            variants={staggerItem}
             className="text-4xl md:text-5xl font-bold
-           mt-4 mb-6 animate-fade-in animation-delay-100
+           mt-4 mb-6
             text-secondary-foreground"
           >
-            Experience that{" "}
+            Pengalaman yang{" "}
             <span className="font-serif italic font-normal text-white">
               {" "}
-              speaks volumes.
+              berbicara banyak.
             </span>
-          </h2>
+          </motion.h2>
 
-          <p
-            className="text-muted-foreground
-           animate-fade-in animation-delay-200"
-          >
-            A timeline of my professional growth, from curious beginner to
-            senior engineer leading teams and building products at scale.
-          </p>
-        </div>
+          <motion.p variants={staggerItem} className="text-muted-foreground">
+            Perjalanan profesional saya, dari magang UI design hingga IT
+            Support, dengan pengalaman di berbagai perusahaan manufaktur dan
+            teknologi.
+          </motion.p>
+        </motion.div>
 
         {/* Timeline */}
         <div className="relative">
-          <div className="timeline-glow absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/70 via-primary/30 to-transparent md:-translate-x-1/2 shadow-[0_0_25px_rgba(32,178,166,0.8)]" />
+          <div className="timeline-glow absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/70 via-primary/30 to-transparent md:-translate-x-1/2 shadow-[0_0_25px_rgba(47,111,237,0.8)]" />
 
           {/* Experience Items */}
-          <div className="space-y-12">
+          <motion.div
+            variants={staggerContainer}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.1 }}
+            className="space-y-12"
+          >
             {experiences.map((exp, idx) => (
-              <div
+              <motion.div
                 key={idx}
-                className="relative grid md:grid-cols-2 gap-8 animate-fade-in"
-                style={{ animationDelay: `${(idx + 1) * 150}ms` }}
+                variants={staggerItem}
+                className="relative grid md:grid-cols-2 gap-8"
               >
                 {/* Timeline Dot */}
                 <div className="absolute left-0 md:left-1/2 top-0 w-3 h-3 bg-primary rounded-full -translate-x-1/2 ring-4 ring-background z-10">
@@ -129,9 +157,9 @@ export const Experience = () => {
                     </div>
                   </div>
                 </div>
-              </div>
+              </motion.div>
             ))}
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

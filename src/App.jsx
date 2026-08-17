@@ -3,20 +3,22 @@ import { Hero } from "@/sections/Hero";
 import { About } from "@/sections/About";
 import { Projects } from "@/sections/Projects";
 import { Experience } from "@/sections/Experience";
-import { Testimonials } from "@/sections/Testimonials";
+import { Certifications } from "@/sections/Certifications";
 import { Contact } from "@/sections/Contact";
 import { Footer } from "./layout/Footer";
+import SplashCursor from "@/components/SplashCursor";
 
 function App() {
   return (
     <div className="min-h-screen overflow-x-hidden">
+      <SplashCursor />
       <Navbar />
       <main>
         <Hero />
         <About />
         <Projects />
         <Experience />
-        <Testimonials />
+        <Certifications />
         <Contact />
       </main>
       <Footer />

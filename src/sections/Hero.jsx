@@ -8,31 +8,41 @@ import {
   Download,
 } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
+import { motion } from "framer-motion";
+import {
+  staggerContainer,
+  staggerItem,
+  useMarqueeShift,
+  useSkew,
+} from "@/lib/animations";
 
 const skills = [
-  "React",
-  "Next.js",
-  "TypeScript",
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "PHP",
+  "Laravel",
+  "Vue JS",
   "Node.js",
-  "GraphQL",
-  "PostgreSQL",
-  "MongoDB",
-  "Redis",
-  "Docker",
-  "AWS",
-  "Vercel",
-  "Tailwind CSS",
-  "Prisma",
-  "Jest",
+  "MySQL",
   "Cypress",
-  "Figma",
+  "Postman",
+  "jQuery",
+  "Ajax",
   "Git",
-  "GitHub Actions",
+  "GitHub",
+  "Figma",
+  "Photoshop",
+  "Linux",
+  "SNMP",
 ];
 
 export const Hero = () => {
+  const skew = useSkew();
+  const marqueeShift = useMarqueeShift(30);
+
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
+    <section className="relative min-h-[100svh] flex flex-col justify-center">
       {/* Bg */}
       <div className="absolute inset-0">
         <img
@@ -49,7 +59,7 @@ export const Hero = () => {
           <div
             className="absolute w-1.5 h-1.5 rounded-full opacity-60"
             style={{
-              backgroundColor: "#20B2A6",
+              backgroundColor: "#2F6FED",
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
               animation: `slow-drift ${
@@ -62,52 +72,72 @@ export const Hero = () => {
       </div>
 
       {/* Content */}
-      <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container mx-auto px-6 pt-16 pb-12 md:pt-24 md:pb-16 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-10 items-center">
           {/* Left Column - Text Content */}
-          <div className="space-y-8">
-            <div className="animate-fade-in">
+          <motion.div
+            variants={staggerContainer}
+            initial="hidden"
+            animate="show"
+            className="space-y-5 md:space-y-6"
+          >
+            <motion.div variants={staggerItem}>
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer • React Specialist
+                Web Developer • IT Support
               </span>
-            </div>
+            </motion.div>
 
             {/* Headline */}
-            <div className="space-y-4">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Crafting <span className="text-primary glow-text">digital</span>
+            <div className="space-y-2.5 md:space-y-3">
+              <motion.h1
+                variants={staggerItem}
+                style={{ skewY: skew }}
+                className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight"
+              >
+                Membangun <span className="text-primary glow-text">solusi</span>
                 <br />
-                experiences with
+                digital untuk bisnis
                 <br />
                 <span className="font-serif italic font-normal text-white">
-                  precision.
+                  yang lebih baik.
                 </span>
-              </h1>
-              <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Pedro Machado — a software engineer specializing in
-                React, Next.js, and TypeScript. I build scalable, performant web
-                applications that users love.
-              </p>
+              </motion.h1>
+              <motion.p
+                variants={staggerItem}
+                className="text-base md:text-lg text-muted-foreground max-w-lg"
+              >
+                Halo, saya Joyo Nurdiansyah — lulusan Sistem Informasi dengan
+                pengalaman dalam pengembangan aplikasi internal, IT Support, dan
+                pengujian aplikasi. Terbiasa mengembangkan aplikasi berbasis
+                Laravel dan MySQL, serta berkolaborasi dengan berbagai divisi di
+                lingkungan manufaktur.
+              </motion.p>
             </div>
 
             {/* CTAs */}
-            <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
+            <motion.div
+              variants={staggerItem}
+              className="flex flex-wrap gap-3"
+            >
+              <Button size="lg" href="https://wa.me/6281316133984">
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
-              <AnimatedBorderButton>
+              <AnimatedBorderButton href="https://drive.google.com/uc?export=download&id=19IcF-0z3-mbIRNr8ABty1JsGKCIgwNDH">
                 <Download className="w-5 h-5" />
                 Download CV
               </AnimatedBorderButton>
-            </div>
+            </motion.div>
 
             {/* Social Links */}
-            <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
-              <span className="text-sm text-muted-foreground">Follow me: </span>
+            <motion.div
+              variants={staggerItem}
+              className="flex flex-wrap items-center gap-4"
+            >
+              <span className="text-sm text-muted-foreground">Ikuti saya: </span>
               {[
                 { icon: Github, href: "#" },
-                { icon: Linkedin, href: "#" },
+                { icon: Linkedin, href: "https://linkedin.com/in/joyo-nurdiansyah" },
                 { icon: Twitter, href: "#" },
               ].map((social, idx) => (
                 <a
@@ -118,10 +148,15 @@ export const Hero = () => {
                   {<social.icon className="w-5 h-5" />}
                 </a>
               ))}
-            </div>
-          </div>
+            </motion.div>
+          </motion.div>
           {/* Right Column - Profile Image */}
-          <div className="relatice animate-fade-in animation-delay-300">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.94 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.4 }}
+            className="relative"
+          >
             {/* Profile Image */}
             <div className="relative max-w-md mx-auto">
               <div
@@ -132,8 +167,8 @@ export const Hero = () => {
               />
               <div className="relative glass rounded-3xl p-2 glow-border">
                 <img
-                  src="/profile-photo.jpg"
-                  alt="Pedro Machado"
+                  src="/projects/porto/foto-profile-formal.jpg"
+                  alt="Joyo Nurdiansyah"
                   className="w-full aspect-[4/5] object-cover rounded-2xl"
                 />
 
@@ -147,21 +182,27 @@ export const Hero = () => {
                   </div>
                 </div>
                 {/* Stats Badge */}
-                <div className="absolute -top-4 -left-4 glass rounded-xl px-4 py-3 animate-float animation-delay-500">
-                  <div className="text-2xl font-bold text-primary">5+</div>
-                  <div className="text-xs text-muted-foreground">
-                    Years Exp.
+                <div className="absolute -top-4 -left-4 bg-slate-900/80 backdrop-blur-md border border-white/10 rounded-xl px-4 py-3 shadow-lg shadow-black/50 animate-float animation-delay-500">
+                  <div className="text-2xl font-bold text-primary">3+</div>
+                  <div className="text-xs text-white/90">
+                    Tahun Pengalaman
                   </div>
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
         </div>
 
         {/* Skills Section */}
-        <div className="mt-20 animate-fade-in animation-delay-600">
-          <p className="text-sm text-muted-foreground mb-6 text-center">
-            Technologies I work with
+        <motion.div
+          initial={{ opacity: 0, y: 32 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+          className="py-16 md:py-24 lg:py-28"
+        >
+          <p className="text-sm text-muted-foreground mb-4 text-center">
+            Teknologi yang saya gunakan
           </p>
           <div className="relative overflow-hidden">
             <div
@@ -172,17 +213,19 @@ export const Hero = () => {
               className="absolute right-0 top-0 bottom-0 w-32
              bg-gradient-to-l from-background to-transparent z-10"
             />
-            <div className="flex animate-marquee">
-              {[...skills, ...skills].map((skill, idx) => (
-                <div key={idx} className="flex-shrink-0 px-8 py-4">
-                  <span className="text-xl font-semibold text-muted-foreground/50 hover:text-muted-foreground transition-colors">
-                    {skill}
-                  </span>
-                </div>
-              ))}
-            </div>
+            <motion.div style={{ x: marqueeShift }}>
+              <div className="flex animate-marquee">
+                {[...skills, ...skills].map((skill, idx) => (
+                  <div key={idx} className="flex-shrink-0 px-8 py-4">
+                    <span className="text-xl font-semibold text-muted-foreground/50 hover:text-muted-foreground transition-colors">
+                      {skill}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </motion.div>
           </div>
-        </div>
+        </motion.div>
       </div>
 
       <div
